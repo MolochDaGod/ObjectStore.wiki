@@ -1,6 +1,14 @@
+<div align="center">
+
+<img src="images/boss-logo.png" width="150" />
+
 # Nexus Nemesis TCG
 
-**Nexus Nemesis** is the Grudge universe's trading card game featuring NFT-backed cards on the Solana blockchain. Collect cards representing heroes, spells, and creatures from across the Grudge factions, then battle other players in strategic card duels.
+*Collect, trade, and battle with NFT-backed cards from the Grudge universe*
+
+</div>
+
+Nexus Nemesis is the Grudge universe's trading card game on the Solana blockchain. Collect cards representing heroes, spells, and creatures from across the Grudge factions, then battle in strategic card duels.
 
 🔗 **Repos:** [github.com/MolochDaGod/Nemesis](https://github.com/MolochDaGod/Nemesis) · [github.com/MolochDaGod/Nexus](https://github.com/MolochDaGod/Nexus)
 
@@ -26,6 +34,10 @@ The **Nexus** platform serves as the game launcher and lobby system for the enti
 ---
 
 ## Card System
+
+<img src="images/mystic-constellation.png" width="600" />
+
+> *The arcane constellation — each node represents a card ability in the Nexus system*
 
 ### Card Types
 - **Hero Cards** — Represent the 4 classes across 6 races
@@ -98,6 +110,10 @@ Nexus Nemesis pulls card data from ObjectStore:
 ---
 
 ## Notable Boss Cards
+
+<img src="images/weapon-hammer.png" width="80" /> <img src="images/weapon-bow.png" width="80" /> <img src="images/weapon-staff.png" width="60" />
+
+> *Weapons and items from the Grudge universe rendered as collectible cards*
 
 | Card | Tier | Location | Special |
 |------|------|----------|---------|

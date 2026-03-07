@@ -1,6 +1,14 @@
+<div align="center">
+
+<img src="images/conquered-logo.png" width="120" />
+
 # Grudge Angeler
 
-**Grudge Angeler** is a pixel art fishing adventure game set in the waters of the Grudge universe. Cast your line across faction-controlled shores, reel in rare catches, and level your Fishing profession from Novice to Legendary.
+*A pixel art fishing adventure in the waters of the Grudge universe*
+
+</div>
+
+Cast your line across faction-controlled shores, reel in rare catches, and level your Fishing profession from Novice to Legendary.
 
 🔗 **Repo:** [github.com/MolochDaGod/grudge-angeler](https://github.com/MolochDaGod/grudge-angeler)
 
@@ -47,6 +55,10 @@ Novice → Apprentice → Journeyman → Expert → Artisan → Master → Grand
 ---
 
 ## Locations
+
+<img src="images/fabled-forest.png" width="400" />
+
+> *The enchanted shores of Fabled territory — home to magical fish species*
 
 Each faction controls different waterways with unique fish populations:
 

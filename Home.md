@@ -1,6 +1,12 @@
+<div align="center">
+
+<img src="images/grudge-logo.png" width="180" />
+
 # Grudge Studio ObjectStore
 
 **Centralized Game Data API & Integration Hub for Grudge Warlords**
+
+</div>
 
 [![Live API](https://img.shields.io/badge/API-Live-brightgreen)](https://molochdagod.github.io/ObjectStore)
 [![Version](https://img.shields.io/badge/version-2.2.0-blue)](https://github.com/MolochDaGod/ObjectStore/releases)
@@ -99,6 +105,16 @@ const swords = await api.search('sword', { tier: 5 });
 | [Data Architecture](Data-Architecture) | Static vs. dynamic data, schemas, Supabase |
 | [Ecosystem](Ecosystem) | All 35+ Grudge Studio projects |
 | [Deployment](Deployment) | GitHub Pages, NPM, Vercel, releases |
+
+### Grudge Universe
+
+| Page | Description |
+|------|-------------|
+| [Universe of Grudge](Universe-of-Grudge) | World lore, factions, races, islands |
+| [Classes & Professions](Classes-and-Professions) | 4 classes, 8 attributes, gathering & crafting |
+| [Beta Warlords](Beta-Warlords) | Turn-based RPG with arena PvP |
+| [Grudge Angeler](Grudge-Angeler) | Pixel art fishing adventure |
+| [Nexus Nemesis TCG](Nexus-Nemesis-TCG) | NFT trading card game on Solana |
 
 ---
 

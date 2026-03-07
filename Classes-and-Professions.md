@@ -1,10 +1,19 @@
+<div align="center">
+
+<img src="images/conquered-logo.png" width="150" />
+
 # Classes & Professions
+
+</div>
 
 ---
 
 ## The Four Classes
 
 ### ⚔️ Warrior
+
+<img src="images/sprite-warrior.png" width="250" /> <img src="images/weapon-hammer.png" width="100" />
+
 **Color:** Red · **Armor:** Plate, Mail · **Signature:** Invincible (2 turns invulnerability)
 
 A fearless frontline fighter specializing in raw power and defense. Forged in the crucible of the Grudge Wars, Warriors are the backbone of any warband.
@@ -26,6 +35,9 @@ A fearless frontline fighter specializing in raw power and defense. Forged in th
 ---
 
 ### 🔮 Mage Priest
+
+<img src="images/sprite-mage.png" width="250" /> <img src="images/weapon-staff.png" width="80" />
+
 **Color:** Purple · **Armor:** Cloth · **Signature:** Mana Shield (mana → defense barrier)
 
 Master of arcane magic and divine healing arts. Drawing power from ancient ley lines and forgotten gods, Mage Priests wield destruction alongside sacred healing.
@@ -73,6 +85,9 @@ A shapeshifter who wields nature and storm magic in human form, then transforms 
 ---
 
 ### 🏹 Ranger
+
+<img src="images/sprite-ranger.png" width="250" /> <img src="images/weapon-bow.png" width="80" />
+
 **Color:** Green · **Armor:** Leather, Mail · **Signature:** Focus (stacking crit passive)
 
 A deadly marksman with precise long-range attacks. Silent and patient, Rangers strike from the shadows with lethal precision.
@@ -111,6 +126,8 @@ A deadly marksman with precise long-range attacks. Silent and patient, Rangers s
 
 ## Gathering Professions
 
+<img src="images/crystal-mine.png" width="400" /> <img src="images/fabled-forest.png" width="400" />
+
 Six gathering skills feed materials into crafting professions:
 
 | Profession | Icon | Resources | Feeds Into |
@@ -142,6 +159,8 @@ Six gathering skills feed materials into crafting professions:
 ---
 
 ## Crafting Professions
+
+<img src="images/miner-skill-tree.png" width="350" /> <img src="images/chef-kitchen.png" width="350" />
 
 | Profession | Role | Crafts | Specializations |
 |------------|------|--------|-----------------|

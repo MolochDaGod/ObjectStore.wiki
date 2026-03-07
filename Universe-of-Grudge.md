@@ -1,6 +1,14 @@
+<div align="center">
+
+<img src="images/grudge-logo.png" width="150" />
+
 # The Universe of Grudge
 
-The Grudge universe is a dark fantasy world shaped by ancient wars, unresolved vendettas, and the relentless struggle between three factions for dominance. Every game in the Grudge Studio catalog takes place within this shared universe, from the turn-based battlefields of Beta Warlords to the quiet shores of Grudge Angeler.
+*A dark fantasy world shaped by ancient wars, unresolved vendettas, and the relentless struggle between three factions for dominance.*
+
+</div>
+
+Every game in the Grudge Studio catalog takes place within this shared universe, from the turn-based battlefields of Beta Warlords to the quiet shores of Grudge Angeler.
 
 ---
 
@@ -11,6 +19,10 @@ The Grudge Wars shattered the old world into scattered islands and fractured kin
 Players spawn into a floating arena where they choose their race and class, then warp to a starting island. From there, they level through AI missions, faction warfare, gear crafting, and profession progression.
 
 ### Key Locations
+
+<img src="images/faction-portals.png" width="700" />
+
+> *The four realms — Fabled groves, Legion hellfire, Crusade heavens, and the Arcane depths*
 
 - **Crusade Island** — Stronghold of The Crusade faction, medieval port city with secret passages and Easter eggs
 - **Fabled Island** — Ancient homeland of The Fabled, steeped in arcane ruins and dwarven forges
@@ -42,6 +54,10 @@ Players spawn into a floating arena where they choose their race and class, then
 ---
 
 ## The Six Races
+
+<p>
+<img src="images/race-human.png" width="100" /> <img src="images/race-barbarian.png" width="100" /> <img src="images/race-orc.png" width="100" /> <img src="images/race-undead.png" width="100" /> <img src="images/race-elf.png" width="100" /> <img src="images/race-dwarf.png" width="100" />
+</p>
 
 | Race | Faction | Trait | Stat Focus | Description |
 |------|---------|-------|------------|-------------|
@@ -84,6 +100,9 @@ All games in the Grudge universe share these core systems via [ObjectStore](Home
 ## Special Items
 
 ### Gouldstone
+
+<img src="images/boss-logo.png" width="120" />
+
 A rare drop from boss encounters. Allows players to **clone themselves**, creating an AI-controlled companion (GOULD) with the original player's stats, gear, and profession levels. Players can deploy up to **15 Gouldstone allies**. Obtained from faction vendors or dropped by bosses.
 
 ---

@@ -1,8 +1,16 @@
+<div align="center">
+
+<img src="images/grudge-rpg-banner.png" width="400" />
+
 # Beta Warlords
 
-**Beta Warlords** is the flagship turn-based RPG of the Grudge universe. Inspired by Final Fantasy VII's combat system, it features sprite-based arena battles, Discord integration, ranked PvP, and deep hero customization — all powered by [ObjectStore](Home).
+*The flagship turn-based RPG of the Grudge universe*
 
 🔗 **Live:** [grudge-warlords-rpg.replit.app](https://grudge-warlords-rpg.replit.app) · **Website:** [grudgewarlords.com](https://grudgewarlords.com)
+
+</div>
+
+Inspired by Final Fantasy VII's combat system, Beta Warlords features sprite-based arena battles, Discord integration, ranked PvP, and deep hero customization — all powered by [ObjectStore](Home).
 
 ---
 
@@ -23,6 +31,11 @@ Players create heroes by choosing a race, class, and faction, then battle in tur
 ## Core Features
 
 ### Hero Creation
+
+<p>
+<img src="images/race-human.png" width="60" /> <img src="images/race-orc.png" width="60" /> <img src="images/race-elf.png" width="60" /> <img src="images/race-undead.png" width="60" /> <img src="images/race-barbarian.png" width="60" /> <img src="images/race-dwarf.png" width="60" />
+</p>
+
 - Choose from **6 races** (Human, Orc, Elf, Undead, Barbarian, Dwarf)
 - Choose from **4 classes** (Warrior, Mage Priest, Worge, Ranger)
 - Automatic faction assignment based on race
@@ -30,6 +43,9 @@ Players create heroes by choosing a race, class, and faction, then battle in tur
 - Equipment loadout with class-restricted weapons
 
 ### Turn-Based Combat
+
+<img src="images/sprite-mage.png" width="200" /> <img src="images/sprite-warrior.png" width="200" /> <img src="images/sprite-ranger.png" width="200" />
+
 - **FF7-style** active turn-based battle system
 - Sprite-based character rendering with attack animations
 - Each class has 4–10 unique abilities with mana/stamina costs
@@ -64,6 +80,9 @@ Start with 20 points, gain +7 per level, max level 20.
 ## Equipment
 
 ### Weapon Types (17 total)
+
+<img src="images/weapon-hammer.png" width="80" /> <img src="images/weapon-bow.png" width="80" /> <img src="images/weapon-staff.png" width="60" />
+
 Swords, Greatswords, Axes, Greataxes, Hammers (1H/2H), Daggers, Spears, Maces, Shields, Bows, Crossbows, Guns, Wands, Staves, Tomes, Off-hand Relics
 
 ### Armor Sets (3 types × 6 tiers)
