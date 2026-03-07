@@ -27,6 +27,7 @@
 ### Grudge Universe
 - [Universe of Grudge](Universe-of-Grudge)
 - [Classes & Professions](Classes-and-Professions)
+- [Skill Trees](Skill-Trees)
 
 ### Games
 - [Beta Warlords](Beta-Warlords)

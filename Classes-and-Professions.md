@@ -172,6 +172,8 @@ Six gathering skills feed materials into crafting professions:
 
 Each crafting profession has a full **skill tree** with 20–40+ nodes across 3 specialization branches, unlocking recipes and bonuses as you level.
 
+**[See all Skill Trees with full node breakdowns →](Skill-Trees)**
+
 ---
 
 ## Rank Tiers
